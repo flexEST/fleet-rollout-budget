@@ -1,0 +1,17 @@
+# Upgrade branch devices, accounting for maintenance and cross-site ISP domains.
+parallel	3
+site	north	2
+site	south	2
+site	east	1
+domain	fiber-a	2
+domain	fiber-b	2
+domain	radio	1
+device	north-a	north	fiber-a	pending	90
+device	north-b	north	fiber-b	pending	70
+device	north-repair	north	fiber-a	offline	0
+device	south-a	south	fiber-a	pending	80
+device	south-b	south	fiber-b	pending	60
+device	south-c	south	fiber-b	pending	50
+device	east-a	east	radio	pending	100
+device	east-repair	east	radio	offline	0
+device	east-previous	east	fiber-b	healthy	0
